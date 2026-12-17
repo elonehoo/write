@@ -61,7 +61,7 @@
     "vite-plugin-pages": "^0.33.3",
     "vite-plugin-terminal-log": "^0.0.1",
     "vitest": "^3.2.7",
-    "vue-tsc": "^2.2.12"
+    "vue-tsc": "^3.4.3"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
